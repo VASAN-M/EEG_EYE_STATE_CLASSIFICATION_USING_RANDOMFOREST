@@ -45,7 +45,6 @@ Random seed is fixed to ensure reproducibility.
 A Random Forest classifier is used with:
 - 400 decision trees
 - Maximum tree depth = 30
-- Out-of-Bag (OOB) score enabled for internal validation
 
 This configuration balances model complexity and generalization.
 
