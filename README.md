@@ -69,3 +69,5 @@ This configuration balances model complexity and generalization.
 1. Install dependencies:
 ```bash
 pip install pandas numpy scikit-learn
+python randomforestclassifier.py
+
